@@ -75,7 +75,7 @@
     <maven-source-plugin.version>3.3.0</maven-source-plugin.version>
     <maven-gpg-plugin.version>3.1.0</maven-gpg-plugin.version>
     <nexus-staging-maven-plugin.version>1.6.13</nexus-staging-maven-plugin.version>
-    <central-publishing-maven-plugin.version>0.4.0</central-publishing-maven-plugin.version>
+    <central-publishing-maven-plugin.version>0.12.0</central-publishing-maven-plugin.version>
     <!-- Licenses -->
     <license-maven-plugin.version>2.7.1</license-maven-plugin.version>
   </properties>
@@ -464,7 +464,6 @@
           <deploymentName>${project.artifactId}-${project.version}</deploymentName>
           <outputFilename>${project.artifactId}-${project.version}.zip</outputFilename>
           <waitUntil>validated</waitUntil>
-          <tokenAuth>true</tokenAuth>
           <failOnBuildFailure>true</failOnBuildFailure>
           <checksums>required</checksums>
           <autoPublish>false</autoPublish>
