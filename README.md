@@ -94,7 +94,7 @@ The versions below are used to build the project and run the local end-to-end se
 
    ```dockerfile
    # In your Spark image Dockerfile
-   ADD https://repo1.maven.org/maven2/io/okdp/okdp-spark-auth-filter/1.4.3/okdp-spark-auth-filter-1.4.3.jar ${SPARK_HOME}/jars
+   ADD https://repo1.maven.org/maven2/io/okdp/okdp-spark-auth-filter/1.4.4/okdp-spark-auth-filter-1.4.4.jar ${SPARK_HOME}/jars
    ```
 
 2. Enable the filter in `spark-defaults.conf` (minimal authentication-only setup):
@@ -128,10 +128,10 @@ Releases are published to [Maven Central](https://central.sonatype.com/artifact/
 
 ```dockerfile
 # Spark 3.x (default jar)
-ADD https://repo1.maven.org/maven2/io/okdp/okdp-spark-auth-filter/1.4.3/okdp-spark-auth-filter-1.4.3.jar ${SPARK_HOME}/jars
+ADD https://repo1.maven.org/maven2/io/okdp/okdp-spark-auth-filter/1.4.4/okdp-spark-auth-filter-1.4.4.jar ${SPARK_HOME}/jars
 
 # Spark 4+ (jakarta jar)
-ADD https://repo1.maven.org/maven2/io/okdp/okdp-spark-auth-filter/1.4.3/okdp-spark-auth-filter-1.4.3-jakarta.jar ${SPARK_HOME}/jars
+ADD https://repo1.maven.org/maven2/io/okdp/okdp-spark-auth-filter/1.4.4/okdp-spark-auth-filter-1.4.4-jakarta.jar ${SPARK_HOME}/jars
 ```
 
 ### Using Maven
@@ -140,7 +140,7 @@ ADD https://repo1.maven.org/maven2/io/okdp/okdp-spark-auth-filter/1.4.3/okdp-spa
 <dependency>
   <groupId>io.okdp</groupId>
   <artifactId>okdp-spark-auth-filter</artifactId>
-  <version>1.4.3</version>
+  <version>1.4.4</version>
   <!-- Spark 4+: uncomment to use the jakarta classifier -->
   <!-- <classifier>jakarta</classifier> -->
 </dependency>
@@ -150,10 +150,10 @@ ADD https://repo1.maven.org/maven2/io/okdp/okdp-spark-auth-filter/1.4.3/okdp-spa
 
 Copy the jar into `${SPARK_HOME}/jars/` on every Spark node:
 
-- Spark 3.x: `okdp-spark-auth-filter-1.4.3.jar`
-- Spark 4+: `okdp-spark-auth-filter-1.4.3-jakarta.jar`
+- Spark 3.x: `okdp-spark-auth-filter-1.4.4.jar`
+- Spark 4+: `okdp-spark-auth-filter-1.4.4-jakarta.jar`
 
-(both downloadable from `https://repo1.maven.org/maven2/io/okdp/okdp-spark-auth-filter/1.4.3/`).
+(both downloadable from `https://repo1.maven.org/maven2/io/okdp/okdp-spark-auth-filter/1.4.4/`).
 
 ### Cleanup
 
