@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.4.5](https://github.com/OKDP/okdp-spark-auth-filter/compare/v1.4.4...v1.4.5) (2026-12-04)
+
+
+### Documentation
+
+* update README to version 1.4.4 ([245f85c](https://github.com/OKDP/okdp-spark-auth-filter/commit/245f85cbf847770d6b649231eb6d48ee37eae14e))
+
 ## [1.4.4](https://github.com/OKDP/okdp-spark-auth-filter/compare/v1.4.3...v1.4.4) (2026-11-27)
 
 
